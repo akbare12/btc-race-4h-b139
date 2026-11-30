@@ -4,4 +4,4 @@ Apex-Ultra V8 V135 — 5-layer BTC race bot for btc-race-4h-20261129-1500. L1 an
 
 ## Grade-local
 
-Pending — grade-local results will be recorded here after the first run.
+- Rev1 (commit 9136c0e5ad164091a5caf2debd5026931408b055): net PnL +$12.492157, 23 trades, win rate 9.09%, max drawdown 0.76%, 0 rejected, fees $2.137432 (2x fees +$10.351468). Guardrails met (trades ok, symbols ok, drawdown ok). action_log_sha256 c6653d23b620c99433d5b0b9cb58958028e1435555fc4c5df4da672fa51fb50f. L1 regrade reproduced byte for byte.
